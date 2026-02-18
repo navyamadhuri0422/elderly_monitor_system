@@ -1,0 +1,5 @@
+08:00, Breakfast
+09:00, Reading
+12:00, Lunch
+14:00, Watching TV
+22:00, Sleeping

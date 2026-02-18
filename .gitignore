@@ -1,0 +1,16 @@
+# Ignore large datasets and generated folders
+OpportunityUCIDataset/
+PAMAP2_Dataset/
+UCI HAR Dataset/
+skeleton-based-action-recognition-master/
+__MACOSX/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model files (if you don't want to track them)
+models/
+
+# Local data outputs and databases
+data/
